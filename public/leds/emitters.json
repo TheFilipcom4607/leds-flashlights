@@ -6376,15 +6376,16 @@
    "lm_lo": 2600.0,
    "lm_hi": 4500.0,
    "cri_min": 70,
-   "cri_max": 70,
+   "cri_max": 90,
    "ccts": [
     1800,
     3000,
     4000,
     5000,
+    5500,
     6500
    ],
-   "r9080": false,
+   "r9080": true,
    "rosy": true,
    "domeless": false,
    "unavailable": false,
@@ -6392,10 +6393,10 @@
    "basis": "typical",
    "footprint_html": "<code>5050</code> · 3V",
    "lm_html": "~2,600–3,300 lm (@ 9 A)<br>(~4,500+ lm overdrive)",
-   "cri_html": "~70",
+   "cri_html": "~70<br>90+ (R9080, 3000–5500K)",
    "cri_label": "CRI",
    "type_html": "",
-   "notes_html": "<b>A very cheap 5050 with a clean multi-die beam: great value for trail lights.</b> Slightly rosy at 3000K–5000K; 1800K–6500K overall, where the 1800K is PC-amber style (<a href=\"https://budgetlightforum.com/t/led-test-review-lumenpioneer-lhp531-all-cct-1800-3000-4000-5000-6500-k-70-cri-very-popular-5050-led-with-good-beam-and-very-good-price/229647\" target=\"_blank\" rel=\"noopener\">BLF Test</a>, <a href=\"https://convoylight.com/products/lmp-lhp531-light-emitting-diode\" target=\"_blank\" rel=\"noopener\">Convoy</a>).",
+   "notes_html": "<b>A very cheap 5050 with a clean multi-die beam: great value for trail lights.</b> Slightly rosy at 3000K–5000K; 1800K–6500K overall, where the 1800K is PC-amber style (<a href=\"https://budgetlightforum.com/t/led-test-review-lumenpioneer-lhp531-all-cct-1800-3000-4000-5000-6500-k-70-cri-very-popular-5050-led-with-good-beam-and-very-good-price/229647\" target=\"_blank\" rel=\"noopener\">BLF Test</a>, <a href=\"https://convoylight.com/products/lmp-lhp531-light-emitting-diode\" target=\"_blank\" rel=\"noopener\">Convoy</a>). Since Dec 2026 Convoy also sells <b>R9080</b> high-CRI bins at 3000K, 4000K, 5000K and 5500K, rated Duv −0.002 to −0.008 (rosy), at the same price as R70; no independent test of them yet (<a href=\"https://convoylight.com/products/lmp-lhp531-light-emitting-diode\" target=\"_blank\" rel=\"noopener\">Convoy</a>).",
    "alternatives": [
     {
      "name": "XHP50.3 HI",
@@ -6475,6 +6476,10 @@
     {
      "label": "3000–5000K",
      "text": "Slightly rosy"
+    },
+    {
+     "label": "R9080 3000–5500K",
+     "text": "High-CRI bins, Duv −0.002 to −0.008 (untested)"
     }
    ],
    "tldr": "A very cheap 5050 with a clean multi-die beam: great value for trail lights.",

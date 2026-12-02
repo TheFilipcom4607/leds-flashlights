@@ -616,8 +616,8 @@
    "candela": [],
    "footprint": "5050 · 3V",
    "output": "~2,600–3,300 lm (@ 9 A) · (~4,500+ lm overdrive)",
-   "colour": "~70",
-   "notes": "A very cheap 5050 with a clean multi-die beam: great value for trail lights. Slightly rosy at 3000K–5000K; 1800K–6500K overall, where the 1800K is PC-amber style."
+   "colour": "~70 · 90+ (R9080, 3000–5500K)",
+   "notes": "A very cheap 5050 with a clean multi-die beam: great value for trail lights. Slightly rosy at 3000K–5000K; 1800K–6500K overall, where the 1800K is PC-amber style. Since Dec 2026 Convoy also sells R9080 high-CRI bins at 3000K, 4000K, 5000K and 5500K (Duv −0.002 to −0.008), at the same price as R70; no independent test yet."
   },
   "W5050SQ3": {
    "title": "LMP W5050SQ3",
