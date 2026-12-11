@@ -19,6 +19,16 @@ lands on the Emitter Index, `/s/convoy s21e` on the Flashlight Index. Routed
 through `src/worker.js` (`run_worker_first`); an exact LED name or flashlight
 model wins over a word that merely appears in the text.
 
+## Search engines and chatbots
+
+Each page's `<head>` carries its title, description, canonical, share image
+(`public/og-*.jpg`, 1200×630 screenshots) and JSON-LD; the counts in them
+("140+ LEDs", "700+ lights") are rounded down so they stay true as data is
+added. `public/llms.txt` and the Markdown copies (`/leds.md`, `/flashlights.md`,
+`/recommend.md`) describe the site for agents; `public/sitemap.xml` lists the
+pages. After a deploy that changes what a page says, run
+`node tools/indexnow.mjs` to tell Bing.
+
 ## Deploy (Cloudflare Workers, static assets)
 
 Connect the repo in the Cloudflare dashboard (Workers & Pages → Create → Workers)

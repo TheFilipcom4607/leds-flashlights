@@ -1,0 +1,19 @@
+/llms.txt
+  Content-Type: text/plain; charset=utf-8
+
+# Markdown copies of the pages: search engines index the HTML page, not the copy.
+/leds.md
+  Content-Type: text/markdown; charset=utf-8
+  Link: <https://light.thefilip.com/leds/>; rel="canonical"
+/flashlights.md
+  Content-Type: text/markdown; charset=utf-8
+  Link: <https://light.thefilip.com/flashlights/>; rel="canonical"
+/recommend.md
+  Content-Type: text/markdown; charset=utf-8
+  Link: <https://light.thefilip.com/recommend/>; rel="canonical"
+
+# The data files behind the pages: useful to agents, useless as a search result.
+/leds/*.json
+  X-Robots-Tag: noindex
+/flashlights/*.json
+  X-Robots-Tag: noindex

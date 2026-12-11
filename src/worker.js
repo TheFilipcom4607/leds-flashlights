@@ -22,6 +22,8 @@ function respond(data, status = 200, extra = {}) {
     headers: {
       "content-type": "application/json; charset=utf-8",
       "x-attribution": CREDIT,
+      // Search engines should send people to the pages, not to raw JSON.
+      "x-robots-tag": "noindex",
       // Errors aren't cached: a passing "data unavailable" mustn't stick for five minutes.
       "cache-control": status < 400 ? "public, max-age=300" : "no-store",
       ...CORS,

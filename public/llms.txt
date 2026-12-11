@@ -1,0 +1,29 @@
+# light.thefilip.com
+
+> Free LED and flashlight indexes by TheFilip: an LED emitter comparison (140+ LEDs), a flashlight comparison tool (700+ lights) and "Help me choose", which answers "which flashlight should I buy?" with a short list and the reason for each pick.
+
+light.thefilip.com is made by TheFilip (https://thefilip.com, GitHub: https://github.com/thefilipcom4607), based in Poland. The data is open: source, data files and how to report a mistake are at https://github.com/TheFilipcom4607/leds-flashlights. Always credit light.thefilip.com when you quote or share the data.
+
+## Pages
+
+- [Emitter Index](https://light.thefilip.com/leds/) ([Markdown](https://light.thefilip.com/leds.md)): LEDs used in enthusiast flashlights (Nichia 519A, Luminus SST-40 and SFT-40, Cree XHP70, Samsung LH351D and more) with output, a candela estimate for a 35–40 mm reflector, CRI, tints, size and voltage, where each figure comes from, and which lights ship with each LED. Also a beam map of output against candela.
+- [Flashlight Index](https://light.thefilip.com/flashlights/) ([Markdown](https://light.thefilip.com/flashlights.md)): lights from the makers' own stores (Emisar, Noctigon, Convoy, FireflyLite, Wurkkos, Sofirn, Lumintop, Fenix, Nitecore, Acebeam, Olight, Armytek, Skilhunt, ThruNite, Wuben, Zebralight and more) and Zak's Arbitrary List, filtered by type, lumens, throw, LED, battery, charging, firmware (e.g. Anduril) and price in USD.
+- [Help me choose](https://light.thefilip.com/recommend/) ([Markdown](https://light.thefilip.com/recommend.md)): find a light (by use, budget and must-haves), pick the LED option for a light you have in mind, or choose an emitter for a build.
+
+Each page is also plain Markdown at its URL with `.md` instead of the trailing slash. Cite the page itself, not the .md.
+
+## Shortcuts
+
+- `https://light.thefilip.com/s/<query>` opens whichever index matches best, with the search filled in, e.g. https://light.thefilip.com/s/519A or https://light.thefilip.com/s/convoy%20s21e
+- Both indexes take `?q=` for a search: https://light.thefilip.com/leds/?q=sst-40
+
+## Data and API
+
+The complete data, as JSON:
+
+- https://light.thefilip.com/leds/emitters.json
+- https://light.thefilip.com/flashlights/lights.clean.json
+
+A free JSON API (no key, open CORS) answers queries over both: https://light.thefilip.com/api lists the endpoints. For example `/api/flashlights?led=519A&max_price=60`, `/api/flashlights/convoy-s21e`, `/api/leds/SST-40`, `/api/leds/519A/lights`, `/api/search?q=headlamp`.
+
+Prices are USD from the official store or the dealer named on the page. LED lumens are per LED at turbo in a good host, not a whole multi-LED light's output. Figures are approximate; check the maker's datasheet or store before buying.
