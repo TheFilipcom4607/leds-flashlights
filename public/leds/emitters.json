@@ -1987,7 +1987,8 @@
    "id": 16,
    "name": "SST-20",
    "alts": [
-    "SST-20"
+    "SST-20",
+    "SST-20-DR"
    ],
    "maker": "Luminus",
    "code": "",
@@ -3648,7 +3649,7 @@
    "cri_html": "~70",
    "cri_label": "CRI",
    "type_html": "",
-   "notes_html": "<b>Unmatched pencil-beam throw for its size: the pick for maximum reach from a small light.</b> 1 mm² die, cool white (~6000K). The same package also comes in green, verdure, red, blue and orange (<a href=\"https://budgetlightforum.com/t/quick-guide-to-popular-leds-updated-for-2024/218708\" target=\"_blank\" rel=\"noopener\">BLF Guide</a>, <a href=\"https://convoylight.com/collections/osram\" target=\"_blank\" rel=\"noopener\">Convoy Osram</a>).<br><br><b>Green</b> (~520 nm): saturated true green with high perceived brightness, popular for hunting and signalling.<br><b>Verdure</b> (phosphor-converted lime/mint): centred near the eye's 555 nm sensitivity peak, so very high lumens per watt and a distinct \"money green\" tint.<br><b>Red</b> (620 nm): red-orange that protects dark adaptation far better than white; for the most night-vision preservation, 660 nm deep red (e.g. SST-20-DR) is better.<br><b>Blue</b> (~445 nm): short-wavelength blue thrower; Emisar/Noctigon also sell a W2 Deep Blue.<br><b>Orange</b> (amber): warm monochrome for wildlife watching and cutting glare in fog and rain (<a href=\"https://convoylight.com/collections/osram\" target=\"_blank\" rel=\"noopener\">Convoy Osram</a>).",
+   "notes_html": "<b>Unmatched pencil-beam throw for its size: the pick for maximum reach from a small light.</b> 1 mm² die, cool white (~6000K). The same package also comes in five colours, each with its own part number (<a href=\"https://budgetlightforum.com/t/quick-guide-to-popular-leds-updated-for-2024/218708\" target=\"_blank\" rel=\"noopener\">BLF Guide</a>, <a href=\"https://convoylight.com/collections/osram\" target=\"_blank\" rel=\"noopener\">Convoy Osram</a>).<br><br><b>Green — KP CSLNM1.F1</b> (pure green, CIE x 0.322 / y 0.639, ~527 nm): 400–630 lm at 1 A — the bright green Convoy builds its \"green light\" models around.<br><b>Verdure — KT CSLNM1.13</b> (~525 nm true green, 519–537 nm bins): 180–280 lm at 1 A — Convoy's \"verdure\" marketing name marks the dimmer green, not a phosphor lime.<br><b>Red — KR CSLNM1.23</b> (617 nm, 612–624 nm bins): 112–180 lm at 1 A, 2.5 A max; red-orange that protects dark adaptation far better than white, though 660 nm deep red (e.g. SST-20-DR) preserves even more.<br><b>Blue — KB CSLNM1.14</b> (455 nm, 445–465 nm bins): 1.0–1.8 W of radiant flux at 1 A, a short-wavelength blue thrower.<br><b>Orange — KY CSLNM1.FY</b> (phosphor-converted amber-yellow, CIE x 0.57 / y 0.42): 140–280 lm at 1 A — warm monochrome for wildlife watching and cutting glare in fog and rain.<br><br>All five share the W1's die and 3 V drive, so each colour throws nearly as hard as the white (<a href=\"https://convoylight.com/products/convoy-s6-18650-flashlight\" target=\"_blank\" rel=\"noopener\">Convoy S6</a>).",
    "alternatives": [
     {
      "name": "W2",
@@ -3665,6 +3666,10 @@
     {
      "name": "LEP",
      "why": "Far more candela, almost no spill"
+    },
+    {
+     "name": "CSLNM1 colour (green / verdure / orange / red / blue)",
+     "why": "The five colour versions of this package"
     }
    ],
    "sources": [
@@ -12185,6 +12190,258 @@
    },
    "cct_notes": [],
    "tldr": "A 3535 round-die \"Ronda\" with a very small emitting area."
+  },
+  {
+   "id": 154,
+   "name": "CSLNM1 colour (green / verdure / orange / red / blue)",
+   "alts": [
+    "CSLNM1 colour",
+    "CSLNM1",
+    "CSLNM1.F1",
+    "CSLNM1.13",
+    "CSLNM1.FY",
+    "CSLNM1.23",
+    "CSLNM1.14"
+   ],
+   "maker": "Osram",
+   "code": "CSLNM1.F1 / .13 / .FY / .23 / .14",
+   "section": "7. Specialty Emitters: UV, IR & Monochromatic",
+   "kind": "Colour",
+   "type_label": "Five colours in the W1 thrower package",
+   "footprints": [
+    "3030"
+   ],
+   "voltages": [
+    "3V"
+   ],
+   "lm_lo": 112.0,
+   "lm_hi": 630.0,
+   "cri_min": null,
+   "cri_max": null,
+   "ccts": [],
+   "r9080": false,
+   "rosy": false,
+   "domeless": false,
+   "unavailable": false,
+   "colours": [
+    "Green",
+    "Lime",
+    "Orange",
+    "Red",
+    "Blue"
+   ],
+   "basis": "datasheet",
+   "footprint_html": "<code>3030</code> · 3V",
+   "lm_html": "112–630 lm @ 1 A (colour-dependent)",
+   "cri_html": "",
+   "cri_label": "CRI",
+   "type_html": "Five colours in the W1 thrower package",
+   "notes_html": "<b>Convoy's rainbow: the five colour versions of the W1's package — each a 1 mm² OSTAR Projection Compact die on 3 V, so each throws nearly as hard as the white.</b> This is the set behind the Convoy S6 \"rainbow\" builds.<br><br><b>Green — KP CSLNM1.F1</b>: pure green (CIE x 0.322 / y 0.639, ~527 nm), 400–630 lm @ 1 A — the bright green in Convoy's green-light models, and the standout of the five.<br><b>Verdure — KT CSLNM1.13</b>: true green ~525 nm (519–537 nm bins), 180–280 lm @ 1 A — Convoy's \"verdure\" name marks the dimmer green, not a phosphor lime.<br><b>Red — KR CSLNM1.23</b>: 617 nm red-orange (612–624 nm bins), 112–180 lm @ 1 A, 2.5 A max; 660 nm deep red (SST-20-DR) preserves night vision even better.<br><b>Blue — KB CSLNM1.14</b>: 455 nm blue (445–465 nm bins), 1.0–1.8 W radiant @ 1 A.<br><b>Orange — KY CSLNM1.FY</b>: phosphor-converted amber-yellow (CIE x 0.57 / y 0.42), 140–280 lm @ 1 A — the warm \"orange\" in Convoy's lineup (<a href=\"https://ams-osram.com/products/leds/color-leds/osram-osram-ostar-projection-compact-kp-cslnm1-f1\" target=\"_blank\" rel=\"noopener\">ams OSRAM</a>, <a href=\"https://convoylight.com/products/convoy-s6-18650-flashlight\" target=\"_blank\" rel=\"noopener\">Convoy S6</a>).",
+   "alternatives": [
+    {
+     "name": "W1",
+     "why": "The white version of the same package"
+    },
+    {
+     "name": "KT CULPM1.13",
+     "why": "The bigger Osram green, rated to 5 A"
+    },
+    {
+     "name": "GT colour (red / green / blue)",
+     "why": "RGB channels in one emitter"
+    }
+   ],
+   "sources": [
+    {
+     "label": "KP CSLNM1.F1 datasheet",
+     "url": "https://look.ams-osram.com/m/4795b3defdea8061/original/KP-CSLNM1-F1-AM.pdf"
+    },
+    {
+     "label": "KT CSLNM1.13 datasheet",
+     "url": "https://look.ams-osram.com/m/56766a75e24cacaa/original/KT-CSLNM1-13.pdf"
+    },
+    {
+     "label": "KR CSLNM1.23 datasheet",
+     "url": "https://look.ams-osram.com/m/7ba82ac9ca49a106/original/KR-CSLNM1-23.pdf"
+    },
+    {
+     "label": "KB CSLNM1.14 datasheet",
+     "url": "https://look.ams-osram.com/m/64394412e3f62464/original/KB-CSLNM1-14-AM.pdf"
+    },
+    {
+     "label": "KY CSLNM1.FY datasheet",
+     "url": "https://look.ams-osram.com/m/30c5d04ba5c0ac39/original/KY-CSLNM1-FY.pdf"
+    },
+    {
+     "label": "Convoy S6 listing",
+     "url": "https://convoylight.com/products/convoy-s6-18650-flashlight"
+    }
+   ],
+   "candela": [],
+   "best_for": [],
+   "cd_lo": null,
+   "cd_hi": null,
+   "throw_lo": null,
+   "throw_hi": null,
+   "beam": 5,
+   "rep": null,
+   "cct_notes": [],
+   "tldr": "Five OSTAR monochromatics in the W1's thrower package: green, verdure, orange, red and blue.",
+   "max_a": 3
+  },
+  {
+   "id": 155,
+   "name": "CSLPM1 colour (green)",
+   "alts": [
+    "CSLPM1 colour",
+    "CSLPM1",
+    "CSLPM1.F1"
+   ],
+   "maker": "Osram",
+   "code": "CSLPM1.F1",
+   "section": "7. Specialty Emitters: UV, IR & Monochromatic",
+   "kind": "Colour",
+   "type_label": "Pure green (~527 nm)",
+   "footprints": [
+    "3030"
+   ],
+   "voltages": [
+    "3V"
+   ],
+   "lm_lo": 560.0,
+   "lm_hi": 800.0,
+   "cri_min": null,
+   "cri_max": null,
+   "ccts": [],
+   "r9080": false,
+   "rosy": false,
+   "domeless": false,
+   "unavailable": false,
+   "colours": [
+    "Green"
+   ],
+   "basis": "datasheet",
+   "footprint_html": "<code>3030</code> · 3V",
+   "lm_html": "560–800 lm @ 1.4 A",
+   "cri_html": "",
+   "cri_label": "CRI",
+   "type_html": "Pure green (~527 nm)",
+   "notes_html": "<b>The W2-size pure green: a 1.55 × 1.24 mm² die at the same colour point as the small CSLNM1.F1 but with roughly twice the output.</b> 560–800 lm @ 1.4 A, Vf ~3.0 V, rated to 5 A (8 A pulsed). ams has discontinued it (final datasheet v1.6, 2026), but Convoy still sells lights with it, e.g. the S6 green option (<a href=\"https://look.ams-osram.com/m/35670bd0746f34c6/original/KP-CSLPM1-F1.pdf\" target=\"_blank\" rel=\"noopener\">datasheet</a>, <a href=\"https://convoylight.com/products/convoy-s6-18650-flashlight\" target=\"_blank\" rel=\"noopener\">Convoy S6</a>).",
+   "alternatives": [
+    {
+     "name": "W2",
+     "why": "The white version of the same package"
+    },
+    {
+     "name": "CSLNM1 colour (green / verdure / orange / red / blue)",
+     "why": "The smaller 1 mm² green"
+    },
+    {
+     "name": "KT CULPM1.13",
+     "why": "The other big Osram green, still in production"
+    }
+   ],
+   "sources": [
+    {
+     "label": "KP CSLPM1.F1 datasheet",
+     "url": "https://look.ams-osram.com/m/35670bd0746f34c6/original/KP-CSLPM1-F1.pdf"
+    },
+    {
+     "label": "ams OSRAM product page",
+     "url": "https://ams-osram.com/products/leds/color-leds/osram-osram-ostar-projection-compact-kp-cslpm1-f1"
+    },
+    {
+     "label": "Convoy S6 listing",
+     "url": "https://convoylight.com/products/convoy-s6-18650-flashlight"
+    }
+   ],
+   "candela": [],
+   "best_for": [],
+   "cd_lo": null,
+   "cd_hi": null,
+   "throw_lo": null,
+   "throw_hi": null,
+   "beam": 4,
+   "rep": null,
+   "cct_notes": [],
+   "tldr": "The W2-size pure green — 560–800 lm, discontinued by ams but still in Convoy lights.",
+   "max_a": 5
+  },
+  {
+   "id": 156,
+   "name": "KR CULPM1.23",
+   "alts": [
+    "CULPM1.23"
+   ],
+   "maker": "Osram",
+   "code": "CULPM1.23",
+   "section": "7. Specialty Emitters: UV, IR & Monochromatic",
+   "kind": "Colour",
+   "type_label": "Red (~622 nm)",
+   "footprints": [
+    "OSTAR Projection Compact"
+   ],
+   "voltages": [
+    "3V"
+   ],
+   "lm_lo": 150.0,
+   "lm_hi": 224.0,
+   "cri_min": null,
+   "cri_max": null,
+   "ccts": [],
+   "r9080": false,
+   "rosy": false,
+   "domeless": false,
+   "unavailable": false,
+   "colours": [
+    "Red"
+   ],
+   "basis": "datasheet",
+   "footprint_html": "ceramic 3.0 × 3.0 mm (OSTAR Projection Compact) · 3V",
+   "lm_html": "150–224 lm @ 1.4 A",
+   "cri_html": "",
+   "cri_label": "CRI",
+   "type_html": "Red (~622 nm)",
+   "notes_html": "<b>The red sibling of the KT CULPM1.13 green: Osram's OSTAR Projection Compact red.</b> Dominant wavelength 615–629 nm (typ. 622 nm) from a 1.5 × 1.2 mm² radiating surface, 150–224 lm @ 1.4 A, Vf ~2.15 V, rated to 5 A. Convoy's big red option — e.g. the S6 red on a 5 A buck driver; for the deepest-red night vision, a 660 nm part like the SST-20-DR goes redder (<a href=\"https://look.ams-osram.com/m/51e51684448ec0b0/original/KR-CULPM1-23.pdf\" target=\"_blank\" rel=\"noopener\">datasheet</a>, <a href=\"https://convoylight.com/products/convoy-s6-18650-flashlight\" target=\"_blank\" rel=\"noopener\">Convoy S6</a>).",
+   "alternatives": [
+    {
+     "name": "KT CULPM1.13",
+     "why": "The green sibling, same package"
+    },
+    {
+     "name": "W2",
+     "why": "The white sibling, same package"
+    },
+    {
+     "name": "CSLNM1 colour (green / verdure / orange / red / blue)",
+     "why": "The smaller 1 mm² red"
+    }
+   ],
+   "sources": [
+    {
+     "label": "KR CULPM1.23 datasheet",
+     "url": "https://look.ams-osram.com/m/51e51684448ec0b0/original/KR-CULPM1-23.pdf"
+    },
+    {
+     "label": "ams OSRAM product page",
+     "url": "https://ams-osram.com/products/leds/color-leds/osram-osram-ostar-projection-compact-kr-culpm1-23"
+    },
+    {
+     "label": "Convoy S6 listing",
+     "url": "https://convoylight.com/products/convoy-s6-18650-flashlight"
+    }
+   ],
+   "candela": [],
+   "best_for": [],
+   "cd_lo": null,
+   "cd_hi": null,
+   "throw_lo": null,
+   "throw_hi": null,
+   "beam": 4,
+   "rep": null,
+   "cct_notes": [],
+   "tldr": "Osram's OSTAR Projection Compact red — the 5 A red sibling of the KT CULPM1.13.",
+   "max_a": 5
   }
  ]
 }

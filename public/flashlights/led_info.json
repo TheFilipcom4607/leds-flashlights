@@ -459,6 +459,33 @@
    "kind": "True green (~530 nm)",
    "notes": "Osram's true-green projection LED, sold by Convoy as its \"Verdure light\" green. OSTAR Projection Compact: dominant wavelength 523–535 nm (typ. 530 nm) from a 1.5 × 1.2 mm² radiating surface, rated to 5 A. The 330–484 lm datasheet bins are at 1.4 A; driven harder it does far more."
   },
+  "CSLNM1 colour": {
+   "title": "CSLNM1 colour (green / verdure / orange / red / blue)",
+   "candela": [],
+   "footprint": "3030 · 3V",
+   "output": "112–630 lm @ 1 A (colour-dependent)",
+   "colour": null,
+   "kind": "Five colours in the W1 thrower package",
+   "notes": "The five colour versions of the W1's 1 mm² OSTAR package: green KP CSLNM1.F1 (400–630 lm @ 1 A), verdure KT CSLNM1.13 (~525 nm, 180–280 lm), red KR CSLNM1.23 (617 nm, 112–180 lm), blue KB CSLNM1.14 (455 nm, radiant-flux-specified) and orange KY CSLNM1.FY (converted amber-yellow, 140–280 lm). All 3 V, all real throwers in colour — the Convoy S6 \"rainbow\" set."
+  },
+  "CSLPM1 colour": {
+   "title": "CSLPM1 colour (green)",
+   "candela": [],
+   "footprint": "3030 · 3V",
+   "output": "560–800 lm @ 1.4 A (datasheet)",
+   "colour": null,
+   "kind": "Pure green (~527 nm)",
+   "notes": "The W2-size pure green (KP CSLPM1.F1): 1.55 × 1.24 mm² die, 560–800 lm @ 1.4 A, rated to 5 A. Discontinued by ams (2026) but still in Convoy's catalogue."
+  },
+  "KR CULPM1.23": {
+   "title": "KR CULPM1.23 (red)",
+   "candela": [],
+   "footprint": "ceramic 3 × 3 mm (OSTAR Projection Compact) · 3V",
+   "output": "150–224 lm @ 1.4 A (datasheet)",
+   "colour": null,
+   "kind": "Red (~622 nm)",
+   "notes": "The red sibling of the KT CULPM1.13 green: dominant wavelength 615–629 nm (typ. 622 nm) from a 1.5 × 1.2 mm² die, 150–224 lm @ 1.4 A, rated to 5 A. Convoy's big red option, e.g. the S6 red."
+  },
   "P9": {
    "title": "P9 (GW PUSTA1.PM)",
    "candela": [],
